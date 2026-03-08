@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#fff7f6;
+            color:#333;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            background-color:#ffaaa5;
+            padding:0 15px;
+            flex-wrap:wrap;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .logo img{
+            width:55px;
+            display:block;
+        }
+
+        .nav-links{
+            display:flex;
+        }
+
+        .nav-links a{
+            display:block;
+            color:#ffe9e3;
+            text-align:center;
+            padding:23px 16px;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            background-color:#ff5d9e;
+        }
+
+        .menu-icon{
+            display:none;
+            font-size:28px;
+            cursor:pointer;
+            color:#ffe9e3;
+            padding:10px;
+        }
+
+        #menu-toggle{
+            display:none;
+        }
+
+        /* HERO / INTRO SECTION */
+        .intro-section{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:40px;
+            padding:60px 40px;
+            max-width:1200px;
+            margin:0 auto;
+        }
+
+        .intro-section img{
+            width:280px;
+            max-width:100%;
+            border-radius:15px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .intro-text{
+            flex:1;
+            max-width:650px;
+        }
+
+        .intro-text h1{
+            font-size:42px;
+            margin-bottom:20px;
+            color:#222;
+        }
+
+        .intro-text p{
+            line-height:1.8;
+            font-size:18px;
+            margin-bottom:20px;
+        }
+
+        .intro-btn{
+            display:inline-block;
+            background-color:#ff5d9e;
+            color:white;
+            text-decoration:none;
+            padding:12px 24px;
+            border-radius:8px;
+            transition:0.3s;
+        }
+
+        .intro-btn:hover{
+            background-color:#e84b8a;
+        }
+
+        /* CARDS SECTION */
+        .about-section{
+            padding:50px 20px 70px;
+            max-width:1200px;
+            margin:0 auto;
+        }
+
+        .about-section h2{
+            text-align:center;
+            font-size:32px;
+            margin-bottom:35px;
+            color:#ff5d9e;
+        }
+
+        .cards-container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .card{
+            flex:1 1 calc(25% - 20px);
+            max-width:calc(25% - 20px);
+            min-width:220px;
+            background-color:#ffe9e3;
+            padding:25px;
+            border-radius:12px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+            text-align:center;
+        }
+
+        .card h3{
+            margin-top:0;
+            margin-bottom:15px;
+            color:#ff5d9e;
+        }
+
+        .card p{
+            line-height:1.6;
+            margin:0;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width:768px){
+
+            .menu-icon{
+                display:block;
+            }
+
+            .nav-links{
+                display:none;
+                flex-direction:column;
+                width:100%;
+                background-color:#ffaaa5;
+            }
+
+            #menu-toggle:checked + .menu-icon + .nav-links{
+                display:flex;
+            }
+
+            .nav-links a{
+                width:100%;
+                border-top:1px solid rgba(255,255,255,0.3);
+            }
+
+            .intro-section{
+                flex-direction:column-reverse;
+                text-align:center;
+                padding:30px 20px;
+            }
+
+            .intro-text h1{
+                font-size:30px;
+            }
+
+            .intro-text p{
+                font-size:16px;
+            }
+
+            .card{
+                flex:1 1 100%;
+                max-width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="pictures/Logo.jpeg" alt="logo">
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <main class="intro-section">
+        <img src="pictures/MyPhoto.jpeg" alt="My photo">
+
+        <div class="intro-text">
+            <h1>Hello, I am Lerato Angel Sithole 🌸</h1>
+
+            <p>
+                I specialize in creating eternal bouquets that are perfect for any occasion.
+                Whether you are celebrating your graduation day, Valentine’s Day, birthdays,
+                anniversaries, or any special moment, I’ve got you covered. My bouquets are
+                carefully designed to be beautiful, unique, and long-lasting.
+            </p>
+
+            <p>
+                Each bouquet is crafted with attention to detail to ensure it brings joy,
+                elegance, and a memorable touch to your special day. My goal is to create
+                something that feels meaningful, stylish, and unforgettable.
+            </p>
+
+            <a href="projects.html" class="intro-btn">View My Bouquets</a>
+        </div>
+    </main>
+
+    <section class="about-section">
+        <h2>What Makes My Work Special</h2>
+
+        <div class="cards-container">
+            <div class="card">
+                <h3>Creative Designs</h3>
+                <p>
+                    I create bouquet arrangements that are elegant, unique, and suitable for many different occasions.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Attention to Detail</h3>
+                <p>
+                    Every bouquet is carefully prepared to ensure beauty, neatness, and a professional finish.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Long-Lasting Beauty</h3>
+                <p>
+                    My eternal bouquets are made to remain beautiful for a long time and become memorable gifts.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Passion & Care</h3>
+                <p>
+                    I put love, care, and dedication into each bouquet so that every customer receives something special.
+                </p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

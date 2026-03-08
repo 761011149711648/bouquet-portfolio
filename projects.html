@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            background-color:#ffaaa5;
+            padding:0 10px;
+            flex-wrap:wrap;
+        }
+
+        .logo img{
+            width:50px;
+            display:block;
+        }
+
+        .nav-links{
+            display:flex;
+        }
+
+        .nav-links a{
+            display:block;
+            color:#ffe9e3;
+            text-align:center;
+            padding:23px 16px;
+            text-decoration:none;
+        }
+
+        .nav-links a:hover{
+            background-color:#ff5d9e;
+        }
+
+        .menu-icon{
+            display:none;
+            font-size:28px;
+            cursor:pointer;
+            color:#ffe9e3;
+            padding:10px;
+        }
+
+        #menu-toggle{
+            display:none;
+        }
+
+        /* GALLERY */
+        .gallery{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:30px 20px;
+        }
+
+        .gallery-item{
+            border:1px solid #ccc;
+            width:calc(25% - 20px);
+            background-color:#fff;
+        }
+
+        .gallery-item:hover{
+            border:1px solid #777;
+        }
+
+        .gallery-item img{
+            width:100%;
+            height:auto;
+            display:block;
+        }
+
+        .desc{
+            padding:15px;
+            text-align:center;
+        }
+
+        /* SKILLS / ABOUT CARDS */
+        .cards-section{
+            padding:40px 20px;
+        }
+
+        .cards-heading{
+            text-align:center;
+            margin-bottom:30px;
+            font-size:32px;
+        }
+
+        .cards-container{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .card{
+            flex:1 1 calc(25% - 20px);
+            max-width:calc(25% - 20px);
+            min-width:220px;
+            background-color:#ffe9e3;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card h3{
+            margin-top:0;
+            color:#ff5d9e;
+        }
+
+        .card p{
+            line-height:1.6;
+            margin-bottom:0;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width:768px){
+
+            .menu-icon{
+                display:block;
+            }
+
+            .nav-links{
+                display:none;
+                flex-direction:column;
+                width:100%;
+                background-color:#ffaaa5;
+            }
+
+            #menu-toggle:checked + .menu-icon + .nav-links{
+                display:flex;
+            }
+
+            .nav-links a{
+                width:100%;
+                border-top:1px solid rgba(255,255,255,0.3);
+            }
+
+            .gallery-item{
+                width:calc(50% - 20px);
+            }
+
+            .card{
+                flex:1 1 100%;
+                max-width:100%;
+            }
+        }
+
+        @media (max-width:480px){
+            .gallery-item{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="pictures/Logo.jpeg" alt="logo">
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- GALLERY SECTION -->
+    <div class="gallery">
+        <div class="gallery-item">
+            <a target="_blank" href="pictures/Bouquet1.jpeg">
+                <img src="pictures/Bouquet1.jpeg" alt="Bouquet1">
+            </a>
+            <div class="desc">Pink and white</div>
+        </div>
+
+        <div class="gallery-item">
+            <a target="_blank" href="pictures/Bouquet2.jpeg">
+                <img src="pictures/Bouquet2.jpeg" alt="Bouquet2">
+            </a>
+            <div class="desc">Red and white</div>
+        </div>
+
+        <div class="gallery-item">
+            <a target="_blank" href="pictures/Bouquet3.jpeg">
+                <img src="pictures/Bouquet3.jpeg" alt="Bouquet3">
+            </a>
+            <div class="desc">Red elegance</div>
+        </div>
+
+        <div class="gallery-item">
+            <a target="_blank" href="pictures/Bouquet4.jpeg">
+                <img src="pictures/Bouquet4.jpeg" alt="Bouquet4">
+            </a>
+            <div class="desc">Pink and red</div>
+        </div>
+    </div>
+
+    <!-- SKILLS / ABOUT CARDS SECTION -->
+    <section class="cards-section">
+        <h2 class="cards-heading">Why Work With Me</h2>
+
+        <div class="cards-container">
+            <div class="card">
+                <h3>Creative Design</h3>
+                <p>
+                    I create bouquet designs that are elegant, unique, and made to suit different occasions and personal styles.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Attention to Detail</h3>
+                <p>
+                    Every bouquet is carefully arranged to ensure neatness, beauty, and a professional finishing touch.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Reliable Service</h3>
+                <p>
+                    I work hard to deliver quality work on time and make sure each customer gets something special and memorable.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Passion for Growth</h3>
+                <p>
+                    I am always improving my creativity, customer service, and presentation skills to grow my brand and business.
+                </p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

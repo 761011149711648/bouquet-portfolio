@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff7f6;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background-color:#ffaaa5;
+    padding:0 10px;
+    flex-wrap:wrap;
+}
+
+.logo img{
+    width:50px;
+}
+
+.nav-links{
+    display:flex;
+}
+
+.nav-links a{
+    display:block;
+    color:#ffe9e3;
+    text-align:center;
+    padding:23px 16px;
+    text-decoration:none;
+}
+
+.nav-links a:hover{
+    background-color:#ff5d9e;
+}
+
+.menu-icon{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+    color:#ffe9e3;
+}
+
+#menu-toggle{
+    display:none;
+}
+
+/* CONTACT SECTION */
+.contact-section{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.contact-section h1{
+    font-size:48px;
+    margin-bottom:40px;
+    color:#ff5d9e;
+}
+
+.contact-list{
+    list-style:none;
+    padding:0;
+}
+
+.contact-list li{
+    margin:15px 0;
+    font-size:20px;
+}
+
+.contact-list a{
+    text-decoration:none;
+    color:#333;
+}
+
+.contact-list a:hover{
+    color:#ff5d9e;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+
+    .menu-icon{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        width:100%;
+        background:#ffaaa5;
+    }
+
+    #menu-toggle:checked + .menu-icon + .nav-links{
+        display:flex;
+    }
+
+    .nav-links a{
+        width:100%;
+        border-top:1px solid rgba(255,255,255,0.3);
+    }
+
+    .contact-section h1{
+        font-size:36px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="pictures/Logo.jpeg" alt="logo">
+</div>
+
+<input type="checkbox" id="menu-toggle">
+
+<label for="menu-toggle" class="menu-icon">☰</label>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact Us</a>
+</div>
+
+</nav>
+
+<section class="contact-section">
+
+<h1>Let's Talk</h1>
+
+<ul class="contact-list">
+
+<li>Email:  
+<a href="mailto:youremail@gmail.com">
+leratosithole692@gmail.com
+</a>
+</li>
+
+<li>Instagram:  
+<a href="#">
+@bouquets_by.lee
+</a>
+</li>
+
+<li>WhatsApp:  
+<a href="#">
+0658925934
+</a>
+</li>
+
+</ul>
+
+</section>
+
+</body>
+</html>
